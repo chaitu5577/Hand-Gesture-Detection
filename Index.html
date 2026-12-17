@@ -1,0 +1,48 @@
+\<!DOCTYPE html>
+
+\<html>
+
+\<head>     \<title>Real-Time Hand Gesture Tracking\</title>     \<link rel="stylesheet" href="style.css"> \</head>
+
+\<body>
+
+```
+<div class="container">
+
+    <h1>Real-Time Hand Gesture Tracking</h1>
+
+    <p>Track your hand movements using AI...</p>
+
+    <div class="video-container">
+
+        <video id="video" autoplay playsinline muted></video>
+
+        <canvas id="canvas"></canvas>
+
+    </div>
+
+    <br>
+
+    <button id="startBtn" onclick="startCamera()">
+        Start Camera
+    </button>
+
+    <h3 id="result">Loading AI Model...</h3>
+
+</div>
+
+<!-- TensorFlow.js -->
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+
+<!-- MediaPipe Hands -->
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands"></script>
+
+<!-- Hand Pose Detection Model -->
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/hand-pose-detection"></script>
+
+<script src="script.js"></script>
+```
+
+\</body>
+
+\</html>
